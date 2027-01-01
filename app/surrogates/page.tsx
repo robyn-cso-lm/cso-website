@@ -381,7 +381,7 @@ export default function SurrogatesPage() {
         </div>
 
         {/* FREE GUIDE - LEAD MAGNET */}
-        <div className="section" style={{ background: 'var(--lavender-light, #E8E0F5)', padding: '80px 40px' }}>
+        <div className="section" id="readiness-guide" style={{ background: 'var(--lavender-light, #E8E0F5)', padding: '80px 40px', scrollMarginTop: 96 }}>
           <SurrogateLeadForm />
         </div>
 

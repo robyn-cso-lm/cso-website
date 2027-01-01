@@ -109,6 +109,30 @@ export default function GuidesPage() {
         </div>
       </section>
 
+      <section className={styles.grid} aria-labelledby="more-journey-guides">
+        <div className={styles.inner}>
+          <h2 id="more-journey-guides">More journey guides</h2>
+          <Link href="/programs#independent-checklist" className={styles.card}>
+            <h3 className={styles.cardTitle}>Independent Journey Checklist</h3>
+            <span className={styles.cardCta}>See the checklist -&gt;</span>
+          </Link>
+        </div>
+      </section>
+
+      <section id="professional-education" className={styles.grid} aria-labelledby="professional-education-heading">
+        <div className={styles.inner}>
+          <h2 id="professional-education-heading">Career &amp; agency education</h2>
+          <Link href="/guides/from-surrogate-to-agency-team" className={styles.card}>
+            <h3 className={styles.cardTitle}>From Surrogate to Agency Team</h3>
+            <span className={styles.cardCta}>Explore the career guide -&gt;</span>
+          </Link>
+          <Link href="/guides/agency-launch-program" className={styles.card}>
+            <h3 className={styles.cardTitle}>Agency Launch Program</h3>
+            <span className={styles.cardCta}>Explore the program and waitlist -&gt;</span>
+          </Link>
+        </div>
+      </section>
+
       <section className={styles.upsell}>
         <div className={styles.inner}>
           <p className={styles.upsellEyebrow}>Not sure where to start?</p>

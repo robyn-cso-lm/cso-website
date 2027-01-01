@@ -22,7 +22,7 @@ export default function SurrogateReadinessPage() {
   return (
     <GuidePageTemplate
       stripeLink={stripeLink}
-      fallbackHref="/surrogates"
+      fallbackHref="/surrogates#readiness-guide"
       fallbackLabel="Get the Free Guide"
       fallbackNote="Free right now on our surrogate page."
       promoBanner="Free right now with code SURROGACY"

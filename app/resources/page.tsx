@@ -33,8 +33,8 @@ const guides = [
     desc: "Everything you need to know if you're considering doing surrogacy without an agency: the risks, the requirements, and the real checklist.",
     forWho: 'For intended parents who want to explore the independent route with open eyes.',
     icon: 'clipboard',
-    href: '/programs',
-    cta: 'See Programs',
+    href: '/programs#independent-checklist',
+    cta: 'See the Checklist',
   },
   {
     title: 'Surrogate Readiness Guide',
@@ -133,6 +133,21 @@ export default function ResourcesPage() {
               start with the $27 guide before moving to the bigger, deeper resources.
             </p>
             <a href="/guides/is-surrogacy-right" className="btn btn-white">Start with the $27 Guide</a>
+          </div>
+        </div>
+
+        <div className="section" id="professional-education">
+          <span className="section-label">More resources</span>
+          <div className="guides-grid">
+            <div className="guide-card">
+              <h3>For partners</h3>
+              <a href="/guides/surrogacy-for-partners">A Surrogacy Guide for Partners</a>
+            </div>
+            <div className="guide-card">
+              <h3>Career &amp; agency education</h3>
+              <p><a href="/guides/from-surrogate-to-agency-team">From Surrogate to Agency Team</a></p>
+              <p><a href="/guides/agency-launch-program">Agency Launch Program and waitlist</a></p>
+            </div>
           </div>
         </div>
 
