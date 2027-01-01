@@ -35,7 +35,7 @@ export default function ProgramsPage() {
   const stripe = getStripeLinks();
   const hasSurrogateCheckout = stripe.surrogate !== '#';
   const surrogatePrice = '$47';
-  const surrogateHref = hasSurrogateCheckout ? stripe.surrogate : '/surrogates';
+  const surrogateHref = hasSurrogateCheckout ? stripe.surrogate : '/surrogates#readiness-guide';
   const surrogateCta = hasSurrogateCheckout ? 'Get the Guide' : 'Get the Free Guide';
   const surrogateNote = hasSurrogateCheckout ? 'Instant download. PDF.' : 'Use code SURROGACY to get it free.';
 
@@ -252,7 +252,7 @@ export default function ProgramsPage() {
               </a>
             </div>
 
-            <div className={styles.productCard}>
+            <div className={styles.productCard} id="independent-checklist" style={{ scrollMarginTop: 96 }}>
               <div className={styles.productIcon}><Icon name="compass" /></div>
               <div className={styles.productHeader}>
                 <h3 className={styles.productTitle}>&ldquo;Independent Journey Checklist&rdquo;</h3>
