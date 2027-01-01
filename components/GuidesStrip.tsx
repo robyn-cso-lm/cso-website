@@ -77,9 +77,9 @@ export default function GuidesStrip() {
             <span className={styles.guideCardLabel}>For Intended Parents</span>
             <span className={styles.guideCardTitle}>IP Program Overview</span>
             <span className={styles.guideCardDesc}>Programs, process, and what to expect from start to finish.</span>
-            <span className={styles.guideCardCta}>Read the guide &rarr;</span>
+            <span className={styles.guideCardCta}>View the overview &rarr;</span>
           </Link>
-          <Link href="/surrogates" className={styles.guideCard}>
+          <Link href="/surrogates#readiness-guide" className={styles.guideCard}>
             <span className={styles.guideCardLabel}>For Surrogates</span>
             <span className={styles.guideCardTitle}>Surrogate Readiness Guide</span>
             <span className={styles.guideCardDesc}>Everything you need to know before applying, including eligibility and screening.</span>
