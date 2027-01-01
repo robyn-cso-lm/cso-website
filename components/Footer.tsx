@@ -84,7 +84,7 @@ export default function Footer() {
               <ul className={styles.columnLinks}>
                 <li><Link href="/surrogates">Apply to Be a Surrogate</Link></li>
                 <li><Link href="/blog?category=Surrogates">Surrogate Resources</Link></li>
-                <li><Link href="/programs#digital">Surrogate Readiness Guide</Link></li>
+                <li><Link href="/guides/surrogate-readiness">Surrogate Readiness Guide</Link></li>
               </ul>
             </div>
 
